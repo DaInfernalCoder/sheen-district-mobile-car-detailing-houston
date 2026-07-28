@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">Sheen District logo</title>
+  <desc id="desc">Four inspection districts crossed by a clean sheen line</desc>
+  <rect width="120" height="120" rx="18" fill="#222734"/>
+  <rect x="27" y="27" width="25" height="25" rx="5" fill="#E2E6EA"/>
+  <rect x="60" y="27" width="25" height="25" rx="5" fill="#63AFC2"/>
+  <rect x="27" y="60" width="25" height="25" rx="5" fill="#63AFC2"/>
+  <rect x="60" y="60" width="25" height="25" rx="5" fill="#E2E6EA"/>
+  <path d="M20 85 91 25" stroke="#E2A83A" stroke-width="7" stroke-linecap="round"/>
+</svg>
